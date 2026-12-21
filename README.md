@@ -3,9 +3,7 @@
 **IsbGridX** is a Java (Eclipse IDE) console application built for the **CS 216L: Data Structures Lab** mini project. It models an Islamabad-inspired city road network (16 locations, 27 two-way roads) as a weighted, undirected graph to help manage locations, check connectivity, plan low-cost fibre optic cabling, dispatch ambulances via the shortest route, and recommend the best site for a new fire station.
 
 ## City Graph Diagram
-![City Graph](docs/city-graph.png)
-
-*(Upload your graph diagram image as `docs/city-graph.png`)*
+![City Graph](docs/city-graph.png.png)
 
 ## Features (Modules)
 1. **Location Directory (Hashing):** Custom string hash function with separate chaining, fast name-to-index lookup during file loading, search/add/delete locations, and hash table display (buckets, collisions, load factor).
@@ -30,13 +28,13 @@ IsbGridX/
 ├── data/
 │   └── city.txt
 ├── docs/
-│   ├── city-graph.png
-│   ├── mod1.png
-│   ├── mod2.png
-│   ├── mod3.png
-│   ├── mod4.png
-│   ├── mod5.png
-│   └── mod6.png
+│   ├── city-graph.png.png
+│   ├── mod1.png.png
+│   ├── mod2.png.png
+│   ├── mod3.png.png
+│   ├── mod4.png.png
+│   ├── mod5.png.png
+│   └── mod6.png.png
 └── README.md
 ```
 
@@ -47,18 +45,18 @@ IsbGridX/
 4. Ensure the **Working Directory** in `Run Configurations` is set to the project root so `data/city.txt` loads properly.
 
 ## Module Screenshots
-* **Module 1 — Location Directory (Hashing):**  
-  ![Module 1](docs/mod1.png)
-* **Module 2 — City Map (Graph Representation):**  
-  ![Module 2](docs/mod2.png)
-* **Module 3 — Network Check (BFS & DFS):**  
-  ![Module 3](docs/mod3.png)
-* **Module 4 — Fibre Network Planner (Kruskal & Prim):**  
-  ![Module 4](docs/mod4.png)
-* **Module 5 — Emergency Dispatch (Dijkstra):**  
-  ![Module 5](docs/mod5.png)
-* **Module 6 — Fire Station Planner (Floyd-Warshall):**  
-  ![Module 6](docs/mod6.png)
+- **Module 1 — Location Directory (Hashing):**  
+  ![Module 1](docs/mod1.png.png)
+- **Module 2 — City Map (Graph Representation):**  
+  ![Module 2](docs/mod2.png.png)
+- **Module 3 — Network Check (BFS & DFS):**  
+  ![Module 3](docs/mod3.png.png)
+- **Module 4 — Fibre Network Planner (Kruskal & Prim):**  
+  ![Module 4](docs/mod4.png.png)
+- **Module 5 — Emergency Dispatch (Dijkstra):**  
+  ![Module 5](docs/mod5.png.png)
+- **Module 6 — Fire Station Planner (Floyd-Warshall):**  
+  ![Module 6](docs/mod6.png.png)
 
 ## Time Complexities
 | Algorithm / Data Structure | Time Complexity |
